@@ -1,0 +1,86 @@
+:root {
+    --grid-border: var(--border, #e5e7eb);
+    --grid-bg: var(--background, #fff);
+    --grid-fg: var(--foreground, #111);
+    --grid-header-bg: var(--accent, #2563eb);
+    --grid-header-fg: #fff;
+    --grid-hover: rgba(37, 99, 235, 0.1);
+}
+
+.nocta-grid {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--grid-bg);
+    color: var(--grid-fg);
+    font-size: 0.9375rem;
+}
+
+.nocta-grid th,
+.nocta-grid td {
+    border: 1px solid var(--grid-border);
+    padding: 0.5rem 0.75rem;
+    white-space: nowrap;
+}
+
+.nocta-grid.sticky-header th {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+.nocta-grid th {
+    background: var(--grid-header-bg);
+    color: var(--grid-header-fg);
+    font-weight: 600;
+}
+
+.nocta-grid tbody tr:hover {
+    background: var(--grid-hover);
+    cursor: pointer;
+}
+
+.nocta-grid.compact th,
+.nocta-grid.compact td {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+}
+
+.nocta-grid.comfortable th,
+.nocta-grid.comfortable td {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.nocta-grid.sticky-columns .sticky-left {
+    position: sticky;
+    left: 0;
+    background: var(--grid-bg);
+    z-index: 4;
+}
+
+.nocta-grid.sticky-columns .sticky-right {
+    position: sticky;
+    right: 0;
+    background: var(--grid-bg);
+    z-index: 4;
+}
+
+.nocta-grid.zebra tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--grid-bg) 95%, black);
+}
+
+.nocta-grid-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+}
+
+.nocta-grid-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    gap: 1rem;
+}

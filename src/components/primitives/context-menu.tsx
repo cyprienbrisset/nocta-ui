@@ -1,0 +1,11 @@
+"use client";
+import * as ContextMenu from "@radix-ui/react-context-menu";
+export const ContextMenuRoot = ContextMenu.Root;
+export const ContextMenuTrigger = ContextMenu.Trigger;
+export const ContextMenuContent = ContextMenu.Content;
+export const ContextMenuItem = ContextMenu.Item;
+export const ContextMenuSeparator = ContextMenu.Separator;
+export const ContextMenuLabel = ContextMenu.Label;
+export const ContextMenuSub = ContextMenu.Sub;
+export const ContextMenuSubTrigger = ContextMenu.SubTrigger;
+export const ContextMenuSubContent = ContextMenu.SubContent;

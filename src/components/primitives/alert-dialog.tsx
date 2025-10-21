@@ -1,0 +1,11 @@
+"use client";
+import * as AlertDialog from "@radix-ui/react-alert-dialog";
+export const AlertDialogRoot = AlertDialog.Root;
+export const AlertDialogTrigger = AlertDialog.Trigger;
+export const AlertDialogContent = AlertDialog.Content;
+export const AlertDialogTitle = AlertDialog.Title;
+export const AlertDialogDescription = AlertDialog.Description;
+export const AlertDialogAction = AlertDialog.Action;
+export const AlertDialogCancel = AlertDialog.Cancel;
+export const AlertDialogPortal = AlertDialog.Portal;
+export const AlertDialogOverlay = AlertDialog.Overlay;

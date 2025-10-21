@@ -1,0 +1,13 @@
+"use client";
+import * as Select from "@radix-ui/react-select";
+export const SelectRoot = Select.Root;
+export const SelectTrigger = Select.Trigger;
+export const SelectValue = Select.Value;
+export const SelectContent = Select.Content;
+export const SelectItem = Select.Item;
+export const SelectSeparator = Select.Separator;
+export const SelectLabel = Select.Label;
+export const SelectGroup = Select.Group;
+export const SelectViewport = Select.Viewport;
+export const SelectScrollUpButton = Select.ScrollUpButton;
+export const SelectScrollDownButton = Select.ScrollDownButton;

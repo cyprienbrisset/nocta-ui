@@ -1,0 +1,52 @@
+/* Tokens CSS pris de ton theme provider : adapte les var si besoin */
+:root {
+    --pt-border: var(--border, #e5e7eb);
+    --pt-bg: var(--background, #fff);
+    --pt-fg: var(--foreground, #111);
+    --pt-muted: var(--muted-foreground, #6b7280);
+    --pt-accent: var(--primary, #2563eb);
+}
+
+.nocta-pivot {
+    width: 100%;
+    overflow: auto;
+}
+
+.nocta-pivot table {
+    width: max-content;
+    min-width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.nocta-pivot th,
+.nocta-pivot td {
+    border: 1px solid var(--pt-border);
+    padding: .5rem .75rem;
+    background: var(--pt-bg);
+    color: var(--pt-fg);
+    vertical-align: top;
+}
+
+.nocta-pivot thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--pt-bg);
+}
+
+.nocta-pivot .first-col-sticky {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--pt-bg);
+}
+
+.nocta-pivot .zebra tbody tr:nth-child(even) td {
+    background: color-mix(in oklab, var(--pt-bg) 92%, black);
+}
+
+.nocta-pivot .total {
+    font-weight: 600;
+    background: color-mix(in oklab, var(--pt-bg) 90%, var(--pt-accent));
+}

@@ -1,0 +1,14 @@
+"use client";
+import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
+export const DropdownMenuRoot = DropdownMenu.Root;
+export const DropdownMenuTrigger = DropdownMenu.Trigger;
+export const DropdownMenuContent = DropdownMenu.Content;
+export const DropdownMenuItem = DropdownMenu.Item;
+export const DropdownMenuGroup = DropdownMenu.Group;
+export const DropdownMenuLabel = DropdownMenu.Label;
+export const DropdownMenuSeparator = DropdownMenu.Separator;
+export const DropdownMenuSub = DropdownMenu.Sub;
+export const DropdownMenuSubTrigger = DropdownMenu.SubTrigger;
+export const DropdownMenuSubContent = DropdownMenu.SubContent;
+export const DropdownMenuCheckboxItem = DropdownMenu.CheckboxItem;
+export const DropdownMenuRadioItem = DropdownMenu.RadioItem;
